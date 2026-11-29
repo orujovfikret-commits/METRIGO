@@ -1,0 +1,22 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# IDE
+.idea/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Local project configuration
+pyproject.toml
+
+# OS files
+.DS_Store
+Thumbs.db
